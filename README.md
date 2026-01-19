@@ -55,9 +55,6 @@
 
 > Django-powered backends with REST APIs connected to modern React / Next.js front-ends.
 
-#### 🔐 **Cauthy** *(Coming Soon)*
-
-> Secure 2FA & password manager concept focused on simplicity and safety.
 
 ---
 
