@@ -1,14 +1,12 @@
 # 👋 Hey, I'm Yassen Ahmed
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=PC+Hardware+Enthusiast;PC+Building+%26+Repair;Hardware+Troubleshooting;Technical+Support;Technology+Explorer](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono\&size=22\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=600\&lines=PC+Hardware+Enthusiast;PC+Building+%26+Repair;Hardware+Troubleshooting;Technical+Support;Technology+Explorer)" alt="Typing SVG" />
-\</p>
+![Typing SVG](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=PC+Hardware+Enthusiast;PC+Building+%26+Repair;Hardware+Troubleshooting;Technical+Support;Technology+Explorer)
 
-\<p align="center">
-&#x20; \<b>🇪🇬 Egypt | 17 Years Old\</b>\<br>
-&#x20; \<b>PC Hardware • Computer Maintenance • Technical Support\</b>\<br>
-&#x20; \<i>Passionate about computers, hardware, and figuring out how technology works.\</i>
-\</p>
+🇪🇬 **Egypt | 17 Years Old**
+
+**PC Hardware • Computer Maintenance • Technical Support**
+
+*Passionate about computers, hardware, and figuring out how technology works.*
 
 ---
 
@@ -32,19 +30,22 @@ I enjoy getting hands-on with technology, understanding problems, and finding pr
 
 ## ⚙️ Technologies & Tools
 
-### Operating Systems
+**Operating Systems**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=windows,linux,ubuntu,debian](https://skillicons.dev/icons?i=windows,linux,ubuntu,debian)" />
-\</p>
+![Windows](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+![Debian](https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white)
 
-### Tools & Technologies
+**Tools & Technologies**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=powershell,bash,git,github,docker](https://skillicons.dev/icons?i=powershell,bash,git,github,docker)" />
-\</p>
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnubash&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
-### Hardware & Maintenance
+**Hardware & Maintenance**
 
 - PC Assembly & Building
 - Hardware Troubleshooting
@@ -71,15 +72,15 @@ Currently expanding my knowledge in:
 
 ## 🛠️ Personal Projects
 
-### 🏠 Home Server Lab
+**🏠 Home Server Lab**
 
 Experimenting with repurposed hardware, local servers, virtualization, and server operating systems.
 
-### 💻 PC Hardware Experiments
+**💻 PC Hardware Experiments**
 
 Building, upgrading, maintaining, and troubleshooting different computer systems.
 
-### ⚙️ Operating System Experiments
+**⚙️ Operating System Experiments**
 
 Exploring Windows and Linux, testing configurations, and understanding how operating systems work.
 
@@ -98,9 +99,11 @@ Exploring Windows and Linux, testing configurations, and understanding how opera
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=YassenDev&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=YassenDev\&show_icons=true\&theme=tokyonight\&hide_border=true)" />   \<img height="165" src="[https://github-readme-streak-stats.herokuapp.com/?user=YassenDev&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=YassenDev\&theme=tokyonight\&hide_border=true)" /> \</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YassenDev&show_icons=true&theme=tokyonight&hide_border=true)
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YassenDev&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YassenDev\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=YassenDev&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YassenDev&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
@@ -116,19 +119,12 @@ Exploring Windows and Linux, testing configurations, and understanding how opera
 
 ## 🌐 Connect With Me
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/YassenDev](https://github.com/YassenDev)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />
-&#x20; \</a>
-&#x20; \<a href="[https://discord.com/users/](https://discord.com/users/)">
-&#x20;   \<img src="[https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge\&logo=discord\&logoColor=white)" alt="Discord" />
-&#x20; \</a>
-\</p>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YassenDev)
+
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/)
 
 ---
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=YassenDev&style=flat-square&color=00D9FF](https://komarev.com/ghpvc/?username=YassenDev\&style=flat-square\&color=00D9FF)" alt="Profile Views" />
-&#x20; \<br>\<br>
-&#x20; \<i>"Understand how things work. Learn by doing. Keep building."\</i>
-\</p>
+![Profile Views](https://komarev.com/ghpvc/?username=YassenDev&style=flat-square&color=00D9FF)
+
+*"Understand how things work. Learn by doing. Keep building."*
