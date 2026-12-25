@@ -1,130 +1,148 @@
-# 👋 Hey, I'm Yassen Ahmed
+# YASSEN AHMED
 
-![Typing SVG](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=PC+Hardware+Enthusiast;PC+Building+%26+Repair;Hardware+Troubleshooting;Technical+Support;Technology+Explorer)
+### `Building • Troubleshooting • Exploring`
 
-🇪🇬 **Egypt | 17 Years Old**
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=20&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Front-End+Developer;Hardware+%26+Software+Troubleshooting;Technology+Enthusiast;Always+Learning.+Always+Building." />
+</p>
 
-**PC Hardware • Computer Maintenance • Technical Support**
-
-*Passionate about computers, hardware, and figuring out how technology works.*
-
----
-
-## 🧠 About Me
-
-I'm a technology enthusiast who enjoys working with computers, building PCs, troubleshooting problems, and exploring how hardware and software work together.
-
-- 🔧 Interested in PC building, hardware upgrades, and computer repair.
-- 🖥️ Enjoy diagnosing and troubleshooting hardware and software issues.
-- ⚙️ Experienced with Windows installation, configuration, and optimization.
-- 💻 Interested in computer maintenance and technical support.
-- 🧩 Enjoy assembling computers and helping others solve technical problems.
-- 🐧 Exploring Linux and different operating systems.
-- 🪟 Currently learning Windows Server and system administration.
-- 🏠 Experimenting with home servers and virtualization.
-- 👑 Founder of **CodixVerse**.
-
-I enjoy getting hands-on with technology, understanding problems, and finding practical solutions.
+<p align="center">
+  <a href="https://github.com/YassenDev">
+    <img src="https://img.shields.io/badge/GitHub-YassenDev-0D1117?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <img src="https://img.shields.io/badge/Location-Egypt-0D1117?style=for-the-badge&logo=googlemaps&logoColor=00D9FF" />
+  <img src="https://komarev.com/ghpvc/?username=YassenDev&style=for-the-badge&color=0D1117&label=PROFILE+VIEWS" />
+</p>
 
 ---
 
-## ⚙️ Technologies & Tools
+## `01 / INTRODUCTION`
 
-**Operating Systems**
+Hey! I'm **Yassen**, a technology enthusiast who enjoys building things, solving technical problems, and exploring how computers work.
 
-![Windows](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Debian](https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white)
+I'm mainly interested in two worlds:
 
-**Tools & Technologies**
+- **Software Development** — Building modern, responsive web interfaces and applications.
+- **Computer Hardware** — Building PCs, troubleshooting problems, maintaining systems, and experimenting with operating systems.
 
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnubash&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-**Hardware & Maintenance**
-
-- PC Assembly & Building
-- Hardware Troubleshooting
-- PC Maintenance & Upgrades
-- Windows Installation & Configuration
-- Drivers & Software Troubleshooting
-- Storage & Disk Management
-- System Optimization
+I enjoy learning by doing, experimenting with new technologies, and turning ideas into real projects.
 
 ---
 
-## 🔬 Exploring & Learning
+## `02 / WHAT I DO`
 
-Currently expanding my knowledge in:
-
-- Windows Server Administration
-- Linux Server Management
-- Virtualization (Proxmox & VMware)
-- PowerShell & Bash
-- NAS, Storage & Backup Solutions
-- Computer Systems & IT Infrastructure
-
----
-
-## 🛠️ Personal Projects
-
-**🏠 Home Server Lab**
-
-Experimenting with repurposed hardware, local servers, virtualization, and server operating systems.
-
-**💻 PC Hardware Experiments**
-
-Building, upgrading, maintaining, and troubleshooting different computer systems.
-
-**⚙️ Operating System Experiments**
-
-Exploring Windows and Linux, testing configurations, and understanding how operating systems work.
+| Area | Focus |
+|:--|:--|
+| 🌐 Front-End Development | Modern web interfaces & responsive design |
+| 🖥️ Hardware | PC building, upgrades & maintenance |
+| 🔧 Troubleshooting | Hardware & software problem-solving |
+| ⚙️ Operating Systems | Windows, Linux & system configuration |
+| 🏠 Home Lab | Servers, virtualization & system experiments |
 
 ---
 
-## 🎯 Future Goals
+## `03 / TECH STACK`
 
-- 🎓 Study Information Technology.
-- 🔧 Develop advanced hardware troubleshooting skills.
-- 🖥️ Gain experience in professional IT support.
-- 🏢 Learn how IT departments manage employee computers and systems.
-- 🐧 Improve my Linux and Windows Server knowledge.
-- 🏠 Build and maintain a home lab.
+**FRONT-END DEVELOPMENT**
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+**BACK-END & TOOLS**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white)
+
+**SYSTEMS & HARDWARE**
+
+![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-121011?style=flat-square&logo=gnubash&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 ---
 
-## 📊 GitHub Statistics
+## `04 / SELECTED PROJECTS`
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YassenDev&show_icons=true&theme=tokyonight&hide_border=true)
+### 📝 Notly
+A clean and minimal notes application focused on simplicity and usability.
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=YassenDev&theme=tokyonight&hide_border=true)
+### ⏳ No Distraction Timer
+A Pomodoro-based Chrome extension designed to help users stay focused.
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YassenDev&layout=compact&theme=tokyonight&hide_border=true)
+### ✅ Just Do It
+A task management application featuring categories, reminders, and a modern interface.
+
+### 🏠 Home Server Lab
+An experimental environment for exploring server operating systems, virtualization, and computer systems.
 
 ---
 
-## 💡 Beyond Technology
+## `05 / CURRENTLY EXPLORING`
+
+```yaml
+learning:
+  - Windows Server
+  - Linux Administration
+  - Proxmox & Virtualization
+  - PowerShell & Bash
+  - NAS & Storage Solutions
+  - System Administration
+
+interests:
+  - PC Hardware
+  - Computer Repair
+  - Technical Support
+  - Software Development
+```
+
+---
+
+## `06 / GITHUB ANALYTICS`
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=YassenDev&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF" />
+  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=YassenDev&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9FF&fire=BD93F9&currStreakLabel=00D9FF" />
+</p>
+
+<p align="center">
+  <img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YassenDev&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF" />
+</p>
+
+---
+
+## `07 / BEYOND THE CODE`
 
 - 🎮 Open-world & story-driven games.
-- 🎵 Music and discovering new technologies.
-- 🔩 Building and fixing PCs.
-- 🧪 Experimenting with operating systems.
+- 🎧 Music and discovering new technologies.
+- 🔩 Building, repairing & experimenting with PCs.
 - 🌙 Most productive after midnight.
 
 ---
 
-## 🌐 Connect With Me
+## `08 / LET'S CONNECT`
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YassenDev)
+<p align="center">
+  <a href="https://github.com/YassenDev">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://discord.com/users/">
+    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
+  </a>
+</p>
 
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/)
-
----
-
-![Profile Views](https://komarev.com/ghpvc/?username=YassenDev&style=flat-square&color=00D9FF)
-
-*"Understand how things work. Learn by doing. Keep building."*
+<p align="center">
+  <br>
+  <i>"Curiosity drives innovation. Learning makes it possible."</i>
+  <br><br>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,100:7B2FF7&height=100&section=footer" />
+</p>
