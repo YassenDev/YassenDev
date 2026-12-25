@@ -1,115 +1,131 @@
-<h1 align="center">👋 Hey there, I'm <span style="color:#FF007F;">Yassen</span></h1>
+# 👋 Hey, I'm Yassen Ahmed
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=F75C7E&center=true&vCenter=true&width=520&lines=Front-End+Developer;Python+Developer;Desktop+%26+Web+Builder;Tech+Explorer;Always+Building+Always+Learning" alt="Typing Animation" />
-</p>
+\<p align="center">   \<img src="[https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=PC+Hardware+Enthusiast;PC+Building+%26+Repair;Hardware+Troubleshooting;Technical+Support;Technology+Explorer](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono\&size=22\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=600\&lines=PC+Hardware+Enthusiast;PC+Building+%26+Repair;Hardware+Troubleshooting;Technical+Support;Technology+Explorer)" alt="Typing SVG" /> \</p>
 
-<p align="center">
-  <b>🇪🇬 Front-End Developer | Python Developer | Full-Stack (Django) | Desktop Apps | Hardware Enthusiast</b><br>
-  <b>👑 CEO & Founder of CodixVerse Team</b><br>
-  <i>Building things that matter — with purpose, passion, and precision.</i>
-</p>
+\<p align="center">   \<b>🇪🇬 Egypt | 17 Years Old\</b>\<br>   \<b>PC Hardware • Computer Maintenance • Technical Support\</b>\<br>   \<i>Passionate about computers, hardware, and figuring out how technology works.\</i> \</p>
 
 ---
 
-### 🧠 About Me
+## 🧠 About Me
 
-* 🧑‍💻 **16-year-old self-taught developer** focused on real-world, production-style projects.
-* 🌐 Strong background in **Front-End Web Development** (HTML, CSS, JavaScript).
-* ⚛️ Building scalable interfaces using **React, Tailwind & Next.js**.
-* 🐍 Backend development with **Python & Django** (APIs, authentication, business logic).
-* 🔗 Creating **RESTful APIs** and connecting front-end with back-end systems.
-* 🖥️ Developing **Desktop Applications** using **Electron**.
-* 🤖 Advanced **Discord bot development** with **Python & py-cord**.
-* 🧠 Experience with **AI APIs** (Groq SDK) and automation scripts.
-* 👑 **CEO & Founder of CodixVerse Team**, leading and managing development projects.
-* 🧩 Active member of **DevXor**, collaborating on real team projects.
-* 🛠️ Hardware enthusiast: PC repair, OS tweaking & system optimization.
-* 🎯 Goal: Study **Computer Engineering** and build powerful software–hardware systems.
+I'm a technology enthusiast who enjoys working with computers, building PCs, troubleshooting problems, and exploring how hardware and software work together.
 
----
+- 🔧 Interested in PC building, hardware upgrades, and computer repair.
+- 🖥️ Enjoy diagnosing and troubleshooting hardware and software issues.
+- ⚙️ Experienced with Windows installation, configuration, and optimization.
+- 💻 Interested in computer maintenance and technical support.
+- 🧩 Enjoy assembling computers and helping others solve technical problems.
+- 🐧 Exploring Linux and different operating systems.
+- 🪟 Currently learning Windows Server and system administration.
+- 🏠 Experimenting with home servers and virtualization.
+- 👑 Founder of **CodixVerse**.
 
-### ⚙️ Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,python,react,nextjs,tailwind,nodejs,express,django,electron,sqlite,mongodb,docker,git,github,vercel" />
-</p>
+I enjoy getting hands-on with technology, understanding problems, and finding practical solutions.
 
 ---
 
-### 🌟 Featured Projects
+## ⚙️ Technologies & Tools
 
-#### 🗒️ **Notly App**
+### Operating Systems
 
-> Clean & minimal notes app with optional descriptions and smooth UI/UX.
+\<p>   \<img src="[https://skillicons.dev/icons?i=windows,linux,ubuntu,debian](https://skillicons.dev/icons?i=windows,linux,ubuntu,debian)" /> \</p>
 
-#### ⏳ **No Distraction Timer**
+### Tools & Technologies
 
-> Chrome extension (Pomodoro-based) that blocks distracting websites to boost focus.
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=powershell,bash,git,github,docker](https://skillicons.dev/icons?i=powershell,bash,git,github,docker)" />
+\</p>
 
-#### ✅ **Just Do It**
+### Hardware & Maintenance
 
-> Advanced task manager with smart reminders, categories, animations, and modern design.
-
-#### 🌐 **Full‑Stack Web Apps**
-
-> Django-powered backends with REST APIs connected to modern React / Next.js front-ends.
-
-
----
-
-### 📚 Currently Learning & Improving
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,nextjs,django,docker,electron,express" /><br>
-  <b>TypeScript</b> • <b>Next.js</b> • <b>Django</b> • <b>Docker</b> • <b>Electron Security</b> • <b>Backend Architecture</b>
-</p>
+- PC Assembly & Building
+- Hardware Troubleshooting
+- PC Maintenance & Upgrades
+- Windows Installation & Configuration
+- Drivers & Software Troubleshooting
+- Storage & Disk Management
+- System Optimization
 
 ---
 
-### 🚀 Future Goals
+## 🔬 Exploring & Learning
 
-* 🎓 Study **Computer Engineering**.
-* 🔧 Build low-level & system-related tools.
-* 🌍 Contribute to impactful **open-source projects**.
-* 🧠 Master **full-stack + desktop app architecture**.
+Currently expanding my knowledge in:
 
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YassenDev&show_icons=true&theme=radical&hide_border=true" height="165"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YassenDev&theme=radical&hide_border=true" height="165"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YassenDev&layout=compact&theme=radical&hide_border=true" height="165"/>
-</p>
+- Windows Server Administration
+- Linux Server Management
+- Virtualization (Proxmox & VMware)
+- PowerShell & Bash
+- NAS, Storage & Backup Solutions
+- Computer Systems & IT Infrastructure
 
 ---
 
-### 🧩 Fun Facts
+## 🛠️ Personal Projects
 
-* 🎮 Enjoy open-world & story-driven games.
-* 🎵 Code with **lofi / chill beats**.
-* 🧰 Love fixing PCs & experimenting with OS builds.
-* 🐍 Favorite language: **Python**.
-* 🌙 Most productive after midnight.
+### 🏠 Home Server Lab
 
----
+Experimenting with repurposed hardware, local servers, virtualization, and server operating systems.
 
-### 🌐 Connect With Me
+### 💻 PC Hardware Experiments
 
-<p align="center">
-  <a href="https://github.com/YassenDev"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"></a>
-  <a href="https://discord.com/users/"><img src="https://img.shields.io/badge/Discord-i__lilhappy-5865F2?style=for-the-badge&logo=discord&logoColor=white"></a>
-  <a href="#"><img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"></a>
-</p>
+Building, upgrading, maintaining, and troubleshooting different computer systems.
+
+### ⚙️ Operating System Experiments
+
+Exploring Windows and Linux, testing configurations, and understanding how operating systems work.
 
 ---
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YassenDev&style=flat-square&color=blue" alt="Profile Views"/><br><br>
-  <i>“Code with purpose — and everything else will follow.”</i>
-</p>
+## 🎯 Future Goals
+
+- 🎓 Study Information Technology.
+- 🔧 Develop advanced hardware troubleshooting skills.
+- 🖥️ Gain experience in professional IT support.
+- 🏢 Learn how IT departments manage employee computers and systems.
+- 🐧 Improve my Linux and Windows Server knowledge.
+- 🏠 Build and maintain a home lab.
+
+---
+
+## 📊 GitHub Statistics
+
+\<p align="center">
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=YassenDev&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=YassenDev\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
+&#x20; \<img height="165" src="[https://github-readme-streak-stats.herokuapp.com/?user=YassenDev&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=YassenDev\&theme=tokyonight\&hide_border=true)" />
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YassenDev&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YassenDev\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+\</p>
+
+---
+
+## 💡 Beyond Technology
+
+- 🎮 Open-world & story-driven games.
+- 🎵 Music and discovering new technologies.
+- 🔩 Building and fixing PCs.
+- 🧪 Experimenting with operating systems.
+- 🌙 Most productive after midnight.
+
+---
+
+## 🌐 Connect With Me
+
+\<p align="center">
+&#x20; \<a href="[https://github.com/YassenDev](https://github.com/YassenDev)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://discord.com/users/](https://discord.com/users/)">
+&#x20;   \<img src="[https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge\&logo=discord\&logoColor=white)" />
+&#x20; \</a>
+\</p>
+
+---
+
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=YassenDev&style=flat-square&color=00D9FF](https://komarev.com/ghpvc/?username=YassenDev\&style=flat-square\&color=00D9FF)" />
+&#x20; \<br>\<br>
+&#x20; \<i>"Understand how things work. Learn by doing. Keep building."\</i>
+\</p>
