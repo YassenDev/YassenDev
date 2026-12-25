@@ -1,8 +1,14 @@
 # 👋 Hey, I'm Yassen Ahmed
 
-\<p align="center">   \<img src="[https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=PC+Hardware+Enthusiast;PC+Building+%26+Repair;Hardware+Troubleshooting;Technical+Support;Technology+Explorer](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono\&size=22\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=600\&lines=PC+Hardware+Enthusiast;PC+Building+%26+Repair;Hardware+Troubleshooting;Technical+Support;Technology+Explorer)" alt="Typing SVG" /> \</p>
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=PC+Hardware+Enthusiast;PC+Building+%26+Repair;Hardware+Troubleshooting;Technical+Support;Technology+Explorer](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono\&size=22\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=600\&lines=PC+Hardware+Enthusiast;PC+Building+%26+Repair;Hardware+Troubleshooting;Technical+Support;Technology+Explorer)" alt="Typing SVG" />
+\</p>
 
-\<p align="center">   \<b>🇪🇬 Egypt | 17 Years Old\</b>\<br>   \<b>PC Hardware • Computer Maintenance • Technical Support\</b>\<br>   \<i>Passionate about computers, hardware, and figuring out how technology works.\</i> \</p>
+\<p align="center">
+&#x20; \<b>🇪🇬 Egypt | 17 Years Old\</b>\<br>
+&#x20; \<b>PC Hardware • Computer Maintenance • Technical Support\</b>\<br>
+&#x20; \<i>Passionate about computers, hardware, and figuring out how technology works.\</i>
+\</p>
 
 ---
 
@@ -28,7 +34,9 @@ I enjoy getting hands-on with technology, understanding problems, and finding pr
 
 ### Operating Systems
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=windows,linux,ubuntu,debian](https://skillicons.dev/icons?i=windows,linux,ubuntu,debian)" /> \</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=windows,linux,ubuntu,debian](https://skillicons.dev/icons?i=windows,linux,ubuntu,debian)" />
+\</p>
 
 ### Tools & Technologies
 
@@ -90,14 +98,9 @@ Exploring Windows and Linux, testing configurations, and understanding how opera
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=YassenDev&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=YassenDev\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
-&#x20; \<img height="165" src="[https://github-readme-streak-stats.herokuapp.com/?user=YassenDev&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=YassenDev\&theme=tokyonight\&hide_border=true)" />
-\</p>
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=YassenDev&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=YassenDev\&show_icons=true\&theme=tokyonight\&hide_border=true)" />   \<img height="165" src="[https://github-readme-streak-stats.herokuapp.com/?user=YassenDev&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=YassenDev\&theme=tokyonight\&hide_border=true)" /> \</p>
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YassenDev&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YassenDev\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-\</p>
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YassenDev&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YassenDev\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
 
 ---
 
@@ -115,17 +118,17 @@ Exploring Windows and Linux, testing configurations, and understanding how opera
 
 \<p align="center">
 &#x20; \<a href="[https://github.com/YassenDev](https://github.com/YassenDev)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />
 &#x20; \</a>
 &#x20; \<a href="[https://discord.com/users/](https://discord.com/users/)">
-&#x20;   \<img src="[https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge\&logo=discord\&logoColor=white)" />
+&#x20;   \<img src="[https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge\&logo=discord\&logoColor=white)" alt="Discord" />
 &#x20; \</a>
 \</p>
 
 ---
 
 \<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=YassenDev&style=flat-square&color=00D9FF](https://komarev.com/ghpvc/?username=YassenDev\&style=flat-square\&color=00D9FF)" />
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=YassenDev&style=flat-square&color=00D9FF](https://komarev.com/ghpvc/?username=YassenDev\&style=flat-square\&color=00D9FF)" alt="Profile Views" />
 &#x20; \<br>\<br>
 &#x20; \<i>"Understand how things work. Learn by doing. Keep building."\</i>
 \</p>
